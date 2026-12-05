@@ -19,6 +19,8 @@ Please cite Shirazi et al. (2024) and Alexander et al. (2017) if you use the dat
 
 ## How to run
 
+All analyses were performed in Python using MNE-Python and run on Google Colab. Initial steps included installing MNE, importing all necessary libraries including scikit-learn, numpy, pandas, and PyEMD. 
+
 1. Put the downloaded files in a folder called `nemar_subset` in your Google Drive.
 2. Open the notebook in Google Colab and run all cells from top to bottom.
 
