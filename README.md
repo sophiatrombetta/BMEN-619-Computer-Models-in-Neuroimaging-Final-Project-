@@ -2,7 +2,7 @@
 
 # EEG Spectral and EMD–Hilbert Features and CBCL Psychopathology Dimensions in Youth: An Exploratory Association Study
 
-Research Question:how do EEG spectral features, EMD-Hilbert features and their shifts between resting state and movie watching state relate to CBCL psychopathology dimensions (P, INT and EXT) in a youth cohort from the Healthy Brain Network?
+Research Question: how do EEG spectral features, EMD-Hilbert features and their shifts between resting state and movie watching state relate to CBCL psychopathology dimensions (P, INT and EXT) in a youth cohort from the Healthy Brain Network?
 
 **Result:** no association survived FDR correction or the permutation test, so there is no evidence of a reliable
 link in this small sample.
